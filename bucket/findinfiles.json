@@ -1,5 +1,5 @@
 {
-    "version": "26.10r6392",
+    "version": "26.12r6496",
     "description": "\"Find in Files\" prototype (GUI for ripgrep in C#) for Notepad4, see https://github.com/zufuliu/notepad4/issues/259.",
     "homepage": "https://github.com/zufuliu/FindInFiles",
     "license": "Unknown",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zufuliu/notepad4/releases/download/v26.10r6392/FindInFiles-net8.0.zip",
-            "hash": "083b1f2567d537e055d69d2f98d6b0c4322e7b4fd461a940586613670d9e5c84"
+            "url": "https://github.com/zufuliu/notepad4/releases/download/v26.12r6496/FindInFiles-net8.0.zip",
+            "hash": "985f2926d3104f0530611c5219d2bbdacb392f17821d6e9e340c7e033441cc57"
         }
     },
     "pre_install": "New-Item -ItemType HardLink -Path \"$dir\" -Name \"rg.exe\" -Target \"$(appdir ripgrep $global)\\current\\rg.exe\" | Out-Null",
