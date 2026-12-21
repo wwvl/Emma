@@ -1,11 +1,11 @@
 {
-    "version": "0.2026.12.14.6817f80",
+    "version": "0.2026.12.21.028b54d",
     "description": "UnblockNeteaseMusic. 解锁网易云音乐客户端变灰歌曲。",
     "homepage": "https://github.com/UnblockNeteaseMusic/server",
     "license": "GPL-3.0-or-later|LGPL-3.0-or-later",
-    "url": "https://github.com/UnblockNeteaseMusic/server/archive/6817f802029e7bef88823d002cca1663b9e31282.zip",
-    "hash": "d0ded7989e7720281d0adeb65ab2debc574ad8083405ba6b0fb3e32e7513c632",
-    "extract_dir": "server-6817f802029e7bef88823d002cca1663b9e31282",
+    "url": "https://github.com/UnblockNeteaseMusic/server/archive/028b54dae0ab40ce658619b1bdcb17a39f39d43e.zip",
+    "hash": "700442a3fe4a906c1b83d6d66064688dd9deb4cfcfebd905afe588b9c23732c4",
+    "extract_dir": "server-028b54dae0ab40ce658619b1bdcb17a39f39d43e",
     "checkver": {
         "url": "https://github.com/UnblockNeteaseMusic/server/commits/enhanced.atom",
         "regex": "(?s)>(\\d+)-(\\d+)-(\\d+)T.*?/(?<sha>(?<short>[0-9a-f]{7})[0-9a-f]{33})",
