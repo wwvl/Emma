@@ -1,13 +1,13 @@
 {
-    "version": "1.5.3.127",
+    "version": "2.0.1.380",
     "description": "Wise System Monitor is a free and user-friendly PC monitoring tool. It helps monitor processes, CPU, memory and network traffic.",
     "homepage": "https://www.wisecleaner.com/wise-system-monitor.html",
     "license": {
         "identifier": "Freeware",
         "url": "https://www.wisecleaner.com/eula.html"
     },
-    "url": "https://downloads.wisecleaner.com/soft/WSMSetup_1.5.3.127.exe",
-    "hash": "280d99a924f95739089ec8f53f96d997afac82024cd8298a0c333670ed9a5480",
+    "url": "https://downloads.wisecleaner.com/soft/WSMSetup_2.0.1.380.exe",
+    "hash": "0be210caa380cafc6394842e5b7a35e00476e5bfdfcc9a86ad7642430b7f783c",
     "innosetup": true,
     "shortcuts": [
         [
