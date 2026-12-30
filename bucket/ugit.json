@@ -1,10 +1,10 @@
 {
-    "version": "5.56.0",
+    "version": "5.57.0",
     "description": "腾讯自研 Git 客户端，让每个人都可以轻松使用 Git.",
     "homepage": "https://ugit.qq.com",
     "license": "Freeware",
-    "url": "https://ugit.qq.com/downloads/ugit_public/UGit-5.56.0-full.nupkg",
-    "hash": "98b642105eb4e95e880ef6be61b66edcbe3c23249ce150c378eb9c678204f3bc",
+    "url": "https://ugit.qq.com/downloads/ugit_public/UGit-5.57.0-full.nupkg",
+    "hash": "58e45a4ad727aaeb6269f47b810b716a2ab5fed2f22299ad8615bf5fe1468201",
     "extract_dir": "lib\\net45",
     "post_install": "Remove-Item \"$dir\\*\" -Include 'UGit_ExecutionStub.exe', 'lib', '7z.*' -Recurse",
     "bin": "UGit.exe",
